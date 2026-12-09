@@ -132,6 +132,7 @@ Visual regression and UI verification powered by AI.
 - [BackstopJS](https://github.com/garris/BackstopJS) 🆓 - Visual regression testing for responsive web UIs.
 - [Pixelmatch](https://github.com/mapbox/pixelmatch) 🆓 - Pixel-level image comparison library.
 - [Reg-Suit](https://github.com/reg-viz/reg-suit) 🆓 - Visual regression testing workflow with publish/notify integrations for CI.
+- [Mint Three.js QA](https://github.com/mintdotgg/mint-threejs-qa) 🆓 - Open-source Playwright visual QA harness and agent skill for inspecting Three.js and WebGL 3D canvases for rendering regressions.
 - [Applitools Eyes](https://applitools.com/) 💰 - Visual AI platform with cross-browser and cross-device verification.
 - [Percy](https://percy.io/) 💰 - Visual review and regression testing, part of BrowserStack.
 - [Chromatic](https://www.chromatic.com/) 💰 - Visual and interaction tests for Storybook.
