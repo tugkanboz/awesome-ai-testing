@@ -67,6 +67,7 @@ Tools and servers that use the Model Context Protocol to give AI agents browser 
 - [TestChimp](https://testchimp.io/) 💰 - QA platform with an MCP server and CLI (@testchimp/cli) that lets coding agents read and update test scenarios, coverage and API operation data, with plans and Playwright tests kept in your Git repo.
 - [Kerno](https://kerno.io) 🆓💰 - The AI Backend Runtime QA Engineer. Runs locally inside your coding agent's loop through MCP and tests each change against your running app and its real databases, queues and services.
 - [TestingBot MCP Server](https://github.com/testingbot/mcp-server) 🆓💰 - Official MCP server for TestingBot's cloud of real browsers and real iOS/Android devices; agents drive a remote browser or device step by step, run Selenium, Playwright, Appium and Maestro tests, test localhost through a tunnel, and diagnose failed tests and builds.
+- [gripui](https://gripui.com/go/gh-ai-testing?to=pricing) 💰 - Local CLI and stdio MCP server (`com.gripui/grip`) that lets AI agents drive local Chrome over CDP or Firefox over WebDriver BiDi via structured page state and numbered action refs, with mid-run human handoff for logins, 2FA, and CAPTCHAs. Paid commercial license ($79/yr Solo Dev, $499/yr Pro Runner; no free tier).
 
 ## Self-Healing Test Frameworks
 
