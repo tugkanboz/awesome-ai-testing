@@ -194,6 +194,7 @@ Tools that use AI to fill coverage gaps and prioritize testing efforts.
 - [Mutahunter](https://github.com/codeintegrity-ai/mutahunter) 🆓 - LLM-based mutation testing for stronger test suites.
 - [Stryker Mutator](https://github.com/stryker-mutator/stryker-js) 🆓 - Mutation testing framework that pairs well with AI test generators.
 - [coverage-guard](https://github.com/sametcelikbicak/coverage-guard) 🆓 - AI agent skill that enforces 100% test coverage for any JavaScript/TypeScript project. Works with Vitest, Jest, react-scripts, and more. Compatible with opencode, Claude Code, Cursor, Windsurf, and GitHub Copilot.
+- [Bite](https://github.com/connabyss/bite) 🆓 - Checks whether a coding AI's "fixed" is true by taking each fix back out and rerunning the tests; with your own API key, an AI worker writes the missing test, kept only if it fails without the fix.
 
 ## AI Test Data Generation
 
