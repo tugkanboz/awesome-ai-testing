@@ -110,6 +110,7 @@ End-to-end testing platforms with AI at the core.
 - [Kane CLI](https://github.com/LambdaTest/kane-cli) 🆓💰 - Testing agent and assurance layer for coding agents that turns a PRD, ticket or spec into acceptance criteria and tests, runs them on the real web or mobile app, and reports which requirements a run has proven, with step-by-step evidence.
 - [e2e](https://github.com/tester-army/e2e) 🆓 - End-to-end testing framework for web and mobile apps that combines natural-language agent steps with locator assertions and replays verified actions without model calls.
 - [Thunders](https://www.thunders.ai/) 💰 - AI test agents that build, run, and maintain end-to-end tests from plain-language descriptions across web, mobile, API, and desktop, with self-healing at runtime and SaaS, hybrid, or self-hosted deployment.
+- [defectly.ai](https://defectly.ai) 🆓💰 - GitHub App whose AI agent explores each staging and pull request preview deployment in a real browser like a new user, with no tests to write, and reports a pass/fail commit check and a GitHub issue per bug with steps and a screenshot.
 
 ## Mobile AI Testing
 
