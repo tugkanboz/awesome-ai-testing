@@ -118,6 +118,7 @@ AI-powered tools specifically for mobile app testing.
 - [Smart-AI-Bot](https://github.com/rejigtian/Smart-AI-Bot) 🆓 - AI-agent platform that runs plain-language UI test cases on real Android devices with visual step-replay reports and self-learning guardrails.
 - [Maestro](https://github.com/mobile-dev-inc/maestro) 🆓💰 - YAML-based mobile UI automation that reads accessibility tree, no XPath needed.
 - [Appium](https://appium.io/) 🆓 - Industry standard mobile automation, with AI plugins for self-healing.
+- [appium-manina-plugin](https://github.com/Manina-AI/appium-manina-plugin) 🆓💰 - Appium plugin that finds iOS and Android elements from a plain-language description using a vision model, for screens without stable IDs or an element tree.
 - [Sofy](https://sofy.ai/) 💰 - No-code AI mobile testing platform.
 - [Kobiton](https://kobiton.com/) 💰 - Mobile device cloud with AI-driven scriptless automation.
 - [HeadSpin](https://www.headspin.io/) 💰 - Mobile testing platform with AI-driven performance insights.
