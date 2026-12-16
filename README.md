@@ -50,6 +50,7 @@ Tools that generate test cases from code, requirements, or user behavior using A
 - [GitHub Copilot](https://github.com/features/copilot) 💰 - AI pair programmer that generates test code in Playwright, Cypress, Selenium across editors.
 - [Cursor](https://cursor.com/) 💰 - AI-first code editor with strong test generation capabilities for major frameworks.
 - [Claude Code](https://claude.com/product/claude-code) 💰 - Anthropic's terminal-based agentic coding assistant, useful for test suite generation and refactoring.
+- [testland/qa](https://github.com/testland/qa) 🆓 - Open-source marketplace of QA skills and agents that AI coding agents load to write, review and triage tests across E2E, API, load, security and accessibility testing.
 
 ## MCP-Based Testing
 
