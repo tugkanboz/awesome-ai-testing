@@ -111,6 +111,7 @@ End-to-end testing platforms with AI at the core.
 - [e2e](https://github.com/tester-army/e2e) 🆓 - End-to-end testing framework for web and mobile apps that combines natural-language agent steps with locator assertions and replays verified actions without model calls.
 - [Thunders](https://www.thunders.ai/) 💰 - AI test agents that build, run, and maintain end-to-end tests from plain-language descriptions across web, mobile, API, and desktop, with self-healing at runtime and SaaS, hybrid, or self-hosted deployment.
 - [TestSprite](https://www.testsprite.com/) 🆓💰 - AI testing agent that runs end-to-end and API tests against your live app in the cloud and reports failures back to coding agents through its open-source CLI.
+- [Dr. Canary](https://www.drcanary.com/capabilities/ai-qa-testing/) 💰 - QA agent that uses your live product in a browser as someone new, with no script, and reports each finding with a screenshot of what it saw.
 
 ## Mobile AI Testing
 
