@@ -331,6 +331,7 @@ Learning resources for AI-powered testing.
 - [awesome-ai-pentest](https://github.com/insidetrust/awesome-ai-pentest) - AI-assisted penetration testing.
 - [awesome-llm-security](https://github.com/corca-ai/awesome-llm-security) - LLM security tools and resources.
 - [awesome-mutation-testing](https://github.com/theofidry/awesome-mutation-testing) - Mutation testing resources.
+- [awesome-ios-device-automation](https://github.com/viktor-svirsky/awesome-ios-device-automation#ai-agents-and-mcp-servers) - MCP servers and agents that drive physical iPhones and iPads, such as Appium MCP running tests on a real iPhone.
 
 ## Contributing
 
