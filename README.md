@@ -269,6 +269,7 @@ Tools to test LLM applications themselves (security, robustness, hallucination).
 - [InferDoctor](https://github.com/anguoyang/inferdoctor) 🆓 - Evidence-driven diagnosis and CI regression gating for LLM applications (RAG, agents, inference): identifies the first broken layer from collected evidence, with PASS / BLOCKED / INCONCLUSIVE gate verdicts.
 - [TestMu AI Agent Testing](https://www.testmuai.com/agent-testing/) 💰 - Testing platform for chat, voice, phone, video, and image AI agents that uses simulated users, hallucination checks, and quality scoring.
 - [agentest](https://github.com/srpadmanabhuni/agentest) 🆓 - Offline, deterministic tests of recorded OpenTelemetry GenAI agent traces, A2A AgentCards and MCP tool lists, with no LLM judge required.
+- [Bot Lookout](https://botlookout.com/?utm_source=github-awesome-ai-testing&utm_medium=github&utm_campaign=botlookout) 💰 - External QA for customer support AI agents that asks the live chat customer questions and checks each reply against the company's own help pages, with a free first check.
 
 ## Browser Automation for AI Agents
 
