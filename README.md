@@ -110,7 +110,8 @@ End-to-end testing platforms with AI at the core.
 - [Kane CLI](https://github.com/LambdaTest/kane-cli) 🆓💰 - Testing agent and assurance layer for coding agents that turns a PRD, ticket or spec into acceptance criteria and tests, runs them on the real web or mobile app, and reports which requirements a run has proven, with step-by-step evidence.
 - [e2e](https://github.com/tester-army/e2e) 🆓 - End-to-end testing framework for web and mobile apps that combines natural-language agent steps with locator assertions and replays verified actions without model calls.
 - [Thunders](https://www.thunders.ai/) 💰 - AI test agents that build, run, and maintain end-to-end tests from plain-language descriptions across web, mobile, API, and desktop, with self-healing at runtime and SaaS, hybrid, or self-hosted deployment.
-- [defectly.ai](https://defectly.ai) 🆓💰 - GitHub App whose AI agent explores each staging and pull request preview deployment in a real browser like a new user, with no tests to write, and reports a pass/fail commit check and a GitHub issue per bug with steps and a screenshot.
+- [TestSprite](https://www.testsprite.com/) 🆓💰 - AI testing agent that runs end-to-end and API tests against your live app in the cloud and reports failures back to coding agents through its open-source CLI.
+- [defectly.ai](https://defectly.ai) 🆓💰 - AI testing service for staging and pull request preview deployments: commit checks and reproducible bug reports (steps, screenshot) filed as GitHub issues.
 
 ## Mobile AI Testing
 
@@ -119,10 +120,12 @@ AI-powered tools specifically for mobile app testing.
 - [Smart-AI-Bot](https://github.com/rejigtian/Smart-AI-Bot) 🆓 - AI-agent platform that runs plain-language UI test cases on real Android devices with visual step-replay reports and self-learning guardrails.
 - [Maestro](https://github.com/mobile-dev-inc/maestro) 🆓💰 - YAML-based mobile UI automation that reads accessibility tree, no XPath needed.
 - [Appium](https://appium.io/) 🆓 - Industry standard mobile automation, with AI plugins for self-healing.
+- [appium-manina-plugin](https://github.com/Manina-AI/appium-manina-plugin) 🆓💰 - Appium plugin that finds iOS and Android elements from a plain-language description using a vision model, for screens without stable IDs or an element tree.
 - [Sofy](https://sofy.ai/) 💰 - No-code AI mobile testing platform.
 - [Kobiton](https://kobiton.com/) 💰 - Mobile device cloud with AI-driven scriptless automation.
 - [HeadSpin](https://www.headspin.io/) 💰 - Mobile testing platform with AI-driven performance insights.
 - [testRigor](https://testrigor.com/) 💰 - Plain English test authoring across web, mobile, and API with AI-driven element identification.
+- [Revyl](https://revyl.com) 🆓💰 - AI end-to-end tests in natural language on cloud iOS simulators and Android emulators, with a CLI and a hosted MCP server that coding agents use to run and verify apps.
 
 ## Visual AI Testing
 
@@ -173,6 +176,7 @@ Use LLMs to evaluate test outputs, assertions, and quality.
 - [Patronus AI](https://www.patronus.ai/) 💰 - Automated evaluation and security testing for LLMs.
 - [Respan](https://www.respan.ai/ai-gateway) 🆓💰 - LLM observability, evaluation, and prompt management platform with a multi-provider gateway.
 - [EvalShift](https://github.com/evalshift/evalshift-cli) 🆓💰 - Regression testing for LLM model changes that replays the same test cases on two models and scores the outputs with LLM-as-judge, semantic and tool-call evaluators.
+- [judgeproof](https://github.com/woqsi/judgeproof) 🆓 - CLI that checks LLM judges against human labels and verifies they received the agent's tool calls, with CI exit codes.
 
 ## Test Analytics and Triage
 
@@ -195,6 +199,7 @@ Tools that use AI to fill coverage gaps and prioritize testing efforts.
 - [Mutahunter](https://github.com/codeintegrity-ai/mutahunter) 🆓 - LLM-based mutation testing for stronger test suites.
 - [Stryker Mutator](https://github.com/stryker-mutator/stryker-js) 🆓 - Mutation testing framework that pairs well with AI test generators.
 - [coverage-guard](https://github.com/sametcelikbicak/coverage-guard) 🆓 - AI agent skill that enforces 100% test coverage for any JavaScript/TypeScript project. Works with Vitest, Jest, react-scripts, and more. Compatible with opencode, Claude Code, Cursor, Windsurf, and GitHub Copilot.
+- [Supercov](https://github.com/supercorp-ai/supercov) 🆓💰 - Asks an AI model, test by test, which executed statements each test would catch if they changed, beside free per-test coverage and mutation testing in eight languages.
 
 ## AI Test Data Generation
 
@@ -218,6 +223,7 @@ Tools for mocking external services, LLM APIs, and dependencies in AI testing pi
 - [Hoverfly](https://github.com/SpectoLabs/hoverfly) 🆓 - Lightweight service virtualization with proxy-based recording and replay.
 - [Twinbay](https://twinbay.ai) 🆓💰 - Stateful copies of third-party APIs (Shopify, Slack, Zendesk and ten more) for testing AI agents. A model compiles outcomes you write in plain language into checks, and Twinbay grades the agent's captured API calls against them.
 - [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) 🆓 - Proxy-based record and replay aimed at coding agents: captures the model API traffic together with the shell exit codes, per-turn file changes and MCP calls, then serves the recorded responses back with the network off so a whole agent session reruns deterministically.
+- [VidaiMock](https://github.com/vidaiUK/VidaiMock) 🆓 - Mock server for LLM APIs and agents (OpenAI, Anthropic, Gemini, Bedrock and more) with realistic streaming and tool calls, for testing AI apps without live providers.
 
 ## Performance Testing with AI
 
@@ -263,6 +269,7 @@ Tools to test LLM applications themselves (security, robustness, hallucination).
 - [AgentProbe](https://github.com/chhayankjain/agentprobe-toolkit) 🆓 - Python fault-injection testing for tool-using LLM agents that wraps tools with deterministic failures (timeouts, rate limits, API errors) or substituted responses, records call evidence, and fails tests when required scenarios are unexercised or user-defined assertions fail.
 - [InferDoctor](https://github.com/anguoyang/inferdoctor) 🆓 - Evidence-driven diagnosis and CI regression gating for LLM applications (RAG, agents, inference): identifies the first broken layer from collected evidence, with PASS / BLOCKED / INCONCLUSIVE gate verdicts.
 - [TestMu AI Agent Testing](https://www.testmuai.com/agent-testing/) 💰 - Testing platform for chat, voice, phone, video, and image AI agents that uses simulated users, hallucination checks, and quality scoring.
+- [agentest](https://github.com/srpadmanabhuni/agentest) 🆓 - Offline, deterministic tests of recorded OpenTelemetry GenAI agent traces, A2A AgentCards and MCP tool lists, with no LLM judge required.
 
 ## Browser Automation for AI Agents
 
