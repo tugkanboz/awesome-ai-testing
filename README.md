@@ -176,6 +176,7 @@ Use LLMs to evaluate test outputs, assertions, and quality.
 - [Respan](https://www.respan.ai/ai-gateway) 🆓💰 - LLM observability, evaluation, and prompt management platform with a multi-provider gateway.
 - [EvalShift](https://github.com/evalshift/evalshift-cli) 🆓💰 - Regression testing for LLM model changes that replays the same test cases on two models and scores the outputs with LLM-as-judge, semantic and tool-call evaluators.
 - [judgeproof](https://github.com/woqsi/judgeproof) 🆓 - CLI that checks LLM judges against human labels and verifies they received the agent's tool calls, with CI exit codes.
+- [traceroot](https://github.com/traceroot-ai/traceroot) 🆓💰 - Open-source observability platform for AI agents that runs LLM-judge detectors on sampled production traces and offline evals with code or LLM scorers.
 
 ## Test Analytics and Triage
 
