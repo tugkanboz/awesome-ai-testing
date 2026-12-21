@@ -284,6 +284,7 @@ Browser automation libraries designed for or commonly used by AI agents.
 - [Notte](https://github.com/nottelabs/notte) 🆓 - Web agent framework for building fast, cost-efficient AI agents that automate web interactions using natural language instructions, with browser session management, structured data extraction, and anti-detection support.
 - [Browserbase](https://www.browserbase.com/) 💰 - Cloud browser infrastructure with natural language automation.
 - [stealthy-auto-browse](https://github.com/psyb0t/docker-stealthy-auto-browse) 🆓 - Stealth browser automation for AI agents: Camoufox (Firefox) in Docker with no CDP exposure and real OS-level input, driven over an HTTP API and MCP; passes Cloudflare, CreepJS and other bot detectors.
+- [StaticBox](https://staticbox.co) 🆓💰 - Persistent cloud Chrome browser on a fixed US residential IP with Streamable HTTP MCP and CDP access, keeping authenticated sessions alive for staging QA and AI agent browser testing (5-minute guest browser and 7-day free trial, then $5/month).
 
 ## Articles and Talks
 
