@@ -301,6 +301,7 @@ Essential reading on AI in software testing.
 - [20 Open-Source Projects Redefining AI + Playwright Testing](https://bug0.com/blog/20-underdog-open-source-projects-pushing-limits-ai-playwright) - Roundup of emerging AI Playwright projects.
 - [Best 12 Generative AI Testing Tools 2026](https://hashnode.com/blog/best-generative-ai-testing-tools-2026) - Ranked review of top GenAI testing platforms.
 - [Give your AI eyes: Introducing Chrome DevTools MCP](https://addyosmani.com/blog/devtools-mcp/) - Deep dive on Chrome DevTools MCP by Addy Osmani.
+- [LLM Testing: How to Test LLM Apps](https://aitestingguide.com/how-to-test-llm-applications/) - Compares DeepEval, Ragas, Promptfoo, Langfuse, Phoenix and LangSmith, with pytest code for unit and end-to-end checks.
 
 ## Courses and Tutorials
 
