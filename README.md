@@ -69,6 +69,8 @@ Tools and servers that use the Model Context Protocol to give AI agents browser 
 - [TestChimp](https://testchimp.io/) 💰 - QA platform with an MCP server and CLI (@testchimp/cli) that lets coding agents read and update test scenarios, coverage and API operation data, with plans and Playwright tests kept in your Git repo.
 - [Kerno](https://kerno.io) 🆓💰 - Continuous verification for AI-written code. Verifies every AI change inside the coding agent session, using your team's tests, security scans and policies, and records signed proof of what each change passed.
 - [TestingBot MCP Server](https://github.com/testingbot/mcp-server) 🆓💰 - Official MCP server for TestingBot's cloud of real browsers and real iOS/Android devices; agents drive a remote browser or device step by step, run Selenium, Playwright, Appium and Maestro tests, test localhost through a tunnel, and diagnose failed tests and builds.
+- [DVERA](https://github.com/SuresoftTechnologies/dvera-plugin) 🆓💰 - MIT-licensed MCP server for generating and running C/C++ unit and integration tests with a licensed Suresoft CT installation.
+- [Mobilebox](https://github.com/mobilebox-dev/mobilebox) 🆓💰 - Coding agents connect to a hosted MCP server to start a cloud Android phone or an iPhone or iPad simulator and install the app under test.
 - [TestMu Embody](https://www.testmuai.com/embody/) 🆓💰 - Hosted MCP server that leases real iPhones, real Android phones, Android emulators, iOS simulators, Macs and Linux desktops to AI agents by the minute, so an agent can install a build, drive the app from screenshots and the UI tree, and read device logs.
 
 ## Self-Healing Test Frameworks
@@ -274,6 +276,7 @@ Tools to test LLM applications themselves (security, robustness, hallucination).
 - [InferDoctor](https://github.com/anguoyang/inferdoctor) 🆓 - Evidence-driven diagnosis and CI regression gating for LLM applications (RAG, agents, inference): identifies the first broken layer from collected evidence, with PASS / BLOCKED / INCONCLUSIVE gate verdicts.
 - [TestMu AI Agent Testing](https://www.testmuai.com/agent-testing/) 💰 - Testing platform for chat, voice, phone, video, and image AI agents that uses simulated users, hallucination checks, and quality scoring.
 - [agentest](https://github.com/srpadmanabhuni/agentest) 🆓 - Offline, deterministic tests of recorded OpenTelemetry GenAI agent traces, A2A AgentCards and MCP tool lists, with no LLM judge required.
+- [SurfaceLoom](https://github.com/LeonEvo1103/surfaceloom) 🆓 - Experimental framework for testing tool-using AI agents in real browser runs: a denied tool must execute zero times and an approved one exactly once, verified by independent side-effect probes.
 - [AgentLeak](https://github.com/yagobski/agentleak) 🆓 - Checks agent tool calls, memory and outputs for leaked personal data or secrets and can fail CI on a leak.
 
 ## Browser Automation for AI Agents
