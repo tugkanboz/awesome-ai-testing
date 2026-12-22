@@ -197,6 +197,7 @@ AI for failure analysis, flaky test detection, and reporting.
 - [CloudBees Smart Tests](https://www.cloudbees.com/capabilities/cloudbees-smart-tests) 💰 - Formerly Launchable. ML-driven predictive test selection and flaky test detection.
 - [BuildPulse](https://buildpulse.io/) 💰 - Flaky test detection and analytics platform.
 - [flaky-test-detector](https://github.com/sametcelikbicak/flaky-test-detector) 🆓 - AI agent skill that detects, analyzes, and eliminates flaky tests across any test runner. Compatible with opencode, Claude Code, Cursor, Windsurf, and GitHub Copilot.
+- [Siever](https://github.com/LeonEvo1103/siever) 🆓 - Periodic GitHub Actions CI and test-trustworthiness audit skill (`siever-ci`) with a thin stdio MCP server and isolated fault-injection (`--prove`) verifier for surfacing fake-green assertions and silent skips.
 
 ## Code Coverage with AI
 
