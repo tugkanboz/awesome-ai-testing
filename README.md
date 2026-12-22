@@ -130,6 +130,7 @@ AI-powered tools specifically for mobile app testing.
 - [HeadSpin](https://www.headspin.io/) 💰 - Mobile testing platform with AI-driven performance insights.
 - [testRigor](https://testrigor.com/) 💰 - Plain English test authoring across web, mobile, and API with AI-driven element identification.
 - [Revyl](https://revyl.com) 🆓💰 - AI end-to-end tests in natural language on cloud iOS simulators and Android emulators, with a CLI and a hosted MCP server that coding agents use to run and verify apps.
+- [VibeView](https://vibeview.io) 🆓💰 - Plain-English tests and AI exploration on cloud iOS simulators, Android emulators, Apple TV and Android TV, and real Roku, Samsung and LG TVs. Coding agents use it through an MCP server and CLI.
 
 ## Visual AI Testing
 
