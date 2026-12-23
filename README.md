@@ -116,6 +116,7 @@ End-to-end testing platforms with AI at the core.
 - [e2e](https://github.com/tester-army/e2e) 🆓 - End-to-end testing framework for web and mobile apps that combines natural-language agent steps with locator assertions and replays verified actions without model calls.
 - [Thunders](https://www.thunders.ai/) 💰 - AI test agents that build, run, and maintain end-to-end tests from plain-language descriptions across web, mobile, API, and desktop, with self-healing at runtime and SaaS, hybrid, or self-hosted deployment.
 - [TestSprite](https://www.testsprite.com/) 🆓💰 - AI testing agent that runs end-to-end and API tests against your live app in the cloud and reports failures back to coding agents through its open-source CLI.
+- [Dr. Canary](https://www.drcanary.com/capabilities/ai-qa-testing/) 💰 - QA agent that uses your live product in a browser as someone new, with no script, and reports each finding with a screenshot of what it saw.
 - [defectly.ai](https://defectly.ai) 🆓💰 - AI testing service for staging and pull request preview deployments: commit checks and reproducible bug reports (steps, screenshot) filed as GitHub issues.
 
 ## Mobile AI Testing
@@ -131,6 +132,7 @@ AI-powered tools specifically for mobile app testing.
 - [HeadSpin](https://www.headspin.io/) 💰 - Mobile testing platform with AI-driven performance insights.
 - [testRigor](https://testrigor.com/) 💰 - Plain English test authoring across web, mobile, and API with AI-driven element identification.
 - [Revyl](https://revyl.com) 🆓💰 - AI end-to-end tests in natural language on cloud iOS simulators and Android emulators, with a CLI and a hosted MCP server that coding agents use to run and verify apps.
+- [Emuly](https://github.com/codewarnab/emuly) 🆓 - Open-source Android emulators that run against your GitHub Codespaces quota, which AI coding agents drive over an HTTP API, CLI and agent skill to install APKs, tap, read the screen and stream video while they test apps.
 - [VibeView](https://vibeview.io) 🆓💰 - Plain-English tests and AI exploration on cloud iOS simulators, Android emulators, Apple TV and Android TV, and real Roku, Samsung and LG TVs. Coding agents use it through an MCP server and CLI.
 
 ## Visual AI Testing
