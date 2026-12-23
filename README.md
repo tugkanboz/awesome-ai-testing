@@ -44,12 +44,14 @@ Tools that generate test cases from code, requirements, or user behavior using A
 - [EvoMaster](https://github.com/WebFuzzing/EvoMaster) 🆓 - First open source AI tool that automatically generates test cases via evolutionary algorithms for REST, GraphQL, and RPC APIs.
 - [EvoSuite](https://github.com/EvoSuite/evosuite) 🆓 - Generates JUnit tests using evolutionary and genetic search-based algorithms for Java.
 - [Pynguin](https://github.com/se2p/pynguin) 🆓 - Automated unit test generation for Python via evolutionary algorithms, from Saarland University.
+- [wardenIQ](https://github.com/adlerqa/wardeniq) 🆓 - Generates tests from requirements and design documents and maps each case to supporting code. Self-hosted, MIT, works with local or hosted models.
 - [Symflower](https://symflower.com/) 💰 - Commercial tool that combines symbolic execution, static analysis, and LLMs to generate unit tests for Java, Go, and Kotlin. Free CLI available with limitations.
 - [CodiumAI / Qodo](https://www.qodo.ai/) 💰 - AI assistant generating meaningful tests from code context.
 - [Diffblue Cover](https://www.diffblue.com/) 💰 - Autonomous Java unit test writer using reinforcement learning.
 - [GitHub Copilot](https://github.com/features/copilot) 💰 - AI pair programmer that generates test code in Playwright, Cypress, Selenium across editors.
 - [Cursor](https://cursor.com/) 💰 - AI-first code editor with strong test generation capabilities for major frameworks.
 - [Claude Code](https://claude.com/product/claude-code) 💰 - Anthropic's terminal-based agentic coding assistant, useful for test suite generation and refactoring.
+- [Apex verify](https://github.com/apex-engine-dev/apex-verify) 🆓 - Generates tests from the task description without seeing the patch, keeps only tests that fail on the old code, and reports whether an AI agent's change is ready, not ready or unknown, with evidence.
 
 ## MCP-Based Testing
 
@@ -65,9 +67,12 @@ Tools and servers that use the Model Context Protocol to give AI agents browser 
 - [prufa-mcp](https://github.com/prufa-dev/prufa-mcp) 🆓💰 - Open-source (Apache-2.0) MCP server connected to Prufa's hosted audit backend; an AI agent runs a QA audit of a web app (analytics, broken flows, security headers, accessibility) and gets back machine-verified findings. First audit is free; further audits and features require a paid plan.
 - [qmax-mcp](https://github.com/Quality-Max/qmax-mcp) 🆓 - MCP server and CLI that gives coding agents independent QA evidence before declaring a web change done: scans a URL for console errors, broken links, accessibility, Core Web Vitals, SEO, and security headers, then generates and runs a deterministic Playwright repro behind a human-approval gate.
 - [TestChimp](https://testchimp.io/) 💰 - QA platform with an MCP server and CLI (@testchimp/cli) that lets coding agents read and update test scenarios, coverage and API operation data, with plans and Playwright tests kept in your Git repo.
-- [Kerno](https://kerno.io) 🆓💰 - The AI Backend Runtime QA Engineer. Runs locally inside your coding agent's loop through MCP and tests each change against your running app and its real databases, queues and services.
+- [Kerno](https://kerno.io) 🆓💰 - Continuous verification for AI-written code. Verifies every AI change inside the coding agent session, using your team's tests, security scans and policies, and records signed proof of what each change passed.
 - [TestingBot MCP Server](https://github.com/testingbot/mcp-server) 🆓💰 - Official MCP server for TestingBot's cloud of real browsers and real iOS/Android devices; agents drive a remote browser or device step by step, run Selenium, Playwright, Appium and Maestro tests, test localhost through a tunnel, and diagnose failed tests and builds.
-- [gripui](https://gripui.com/docs) 💰 - CLI and stdio MCP server that drives local Chrome (CDP) or Firefox (WebDriver BiDi) from numbered page refs. A login-form check: `gripui go https://staging.example.com/login`, `gripui hud` to list the refs, `gripui type 4 "qa@example.com"` and `gripui do 7` to submit, then `gripui read` to assert the dashboard text.
+- [gripui](https://gripui.com/docs) 💰 - CLI and MCP server for testing local Chrome and Firefox sessions using numbered page elements.
+- [DVERA](https://github.com/SuresoftTechnologies/dvera-plugin) 🆓💰 - MIT-licensed MCP server for generating and running C/C++ unit and integration tests with a licensed Suresoft CT installation.
+- [Mobilebox](https://github.com/mobilebox-dev/mobilebox) 🆓💰 - Coding agents connect to a hosted MCP server to start a cloud Android phone or an iPhone or iPad simulator and install the app under test.
+- [TestMu Embody](https://www.testmuai.com/embody/) 🆓💰 - Hosted MCP server that leases real iPhones, real Android phones, Android emulators, iOS simulators, Macs and Linux desktops to AI agents by the minute, so an agent can install a build, drive the app from screenshots and the UI tree, and read device logs.
 
 ## Self-Healing Test Frameworks
 
@@ -95,7 +100,7 @@ End-to-end testing platforms with AI at the core.
 - [Meticulous](https://www.meticulous.ai/) 💰 - Records real user sessions and generates regression tests automatically.
 - [QA.tech](https://qa.tech/) 💰 - AI testing agent that verifies every pull request with exploratory and end-to-end tests across web, mobile, and APIs, before or after merge.
 - [Momentic](https://momentic.ai/) 💰 - AI-native end-to-end testing platform that writes, runs, and maintains web and mobile tests automatically using natural language.
-- [Agentiqa](https://agentiqa.com/) 🆓💰 - AI Quality System for production AI agents: AI Quality Manager runs critical user flows in a real browser and checks the results in the systems the agent wrote to, with a free Community Edition (20 runs/month) for web apps.
+- [Agentiqa](https://agentiqa.com/) 💰 - Runs browser tasks from plain-language instructions and compares results with the previous release.
 - [Autify](https://autify.com/) 💰 - No-code end-to-end testing platform with AI-driven maintenance.
 - [Reflect](https://smartbear.com/product/reflect/) 💰 - No-code regression testing with AI-assisted authoring.
 - [QA Wolf](https://www.qawolf.com/) 💰 - AI-powered QA-as-a-service generating Playwright tests at scale.
@@ -112,6 +117,8 @@ End-to-end testing platforms with AI at the core.
 - [e2e](https://github.com/tester-army/e2e) 🆓 - End-to-end testing framework for web and mobile apps that combines natural-language agent steps with locator assertions and replays verified actions without model calls.
 - [Thunders](https://www.thunders.ai/) 💰 - AI test agents that build, run, and maintain end-to-end tests from plain-language descriptions across web, mobile, API, and desktop, with self-healing at runtime and SaaS, hybrid, or self-hosted deployment.
 - [TestSprite](https://www.testsprite.com/) 🆓💰 - AI testing agent that runs end-to-end and API tests against your live app in the cloud and reports failures back to coding agents through its open-source CLI.
+- [Dr. Canary](https://www.drcanary.com/capabilities/ai-qa-testing/) 💰 - QA agent that uses your live product in a browser as someone new, with no script, and reports each finding with a screenshot of what it saw.
+- [defectly.ai](https://defectly.ai) 🆓💰 - AI testing service for staging and pull request preview deployments: commit checks and reproducible bug reports (steps, screenshot) filed as GitHub issues.
 
 ## Mobile AI Testing
 
@@ -126,6 +133,8 @@ AI-powered tools specifically for mobile app testing.
 - [HeadSpin](https://www.headspin.io/) 💰 - Mobile testing platform with AI-driven performance insights.
 - [testRigor](https://testrigor.com/) 💰 - Plain English test authoring across web, mobile, and API with AI-driven element identification.
 - [Revyl](https://revyl.com) 🆓💰 - AI end-to-end tests in natural language on cloud iOS simulators and Android emulators, with a CLI and a hosted MCP server that coding agents use to run and verify apps.
+- [Emuly](https://github.com/codewarnab/emuly) 🆓 - Open-source Android emulators that run against your GitHub Codespaces quota, which AI coding agents drive over an HTTP API, CLI and agent skill to install APKs, tap, read the screen and stream video while they test apps.
+- [VibeView](https://vibeview.io) 🆓💰 - Plain-English tests and AI exploration on cloud iOS simulators, Android emulators, Apple TV and Android TV, and real Roku, Samsung and LG TVs. Coding agents use it through an MCP server and CLI.
 
 ## Visual AI Testing
 
@@ -173,10 +182,13 @@ Use LLMs to evaluate test outputs, assertions, and quality.
 - [Evidently](https://github.com/evidentlyai/evidently) 🆓💰 - Open-source Python library for evaluating, testing, and monitoring ML and LLM systems with 100+ built-in metrics for data quality, drift detection, and LLM output quality.
 - [LangSmith](https://www.langchain.com/langsmith) 💰 - LangChain's platform for testing and monitoring LLM apps.
 - [Braintrust](https://www.braintrust.dev/) 💰 - LLM eval platform with experiments, datasets, and observability.
+- [Agnost AI](https://agnost.ai/) 🆓💰 - Production monitoring for AI agents: an LLM judge checks every live conversation against plain-English rules and alerts on matches in Slack, email or webhooks.
 - [Patronus AI](https://www.patronus.ai/) 💰 - Automated evaluation and security testing for LLMs.
 - [Respan](https://www.respan.ai/ai-gateway) 🆓💰 - LLM observability, evaluation, and prompt management platform with a multi-provider gateway.
 - [EvalShift](https://github.com/evalshift/evalshift-cli) 🆓💰 - Regression testing for LLM model changes that replays the same test cases on two models and scores the outputs with LLM-as-judge, semantic and tool-call evaluators.
 - [judgeproof](https://github.com/woqsi/judgeproof) 🆓 - CLI that checks LLM judges against human labels and verifies they received the agent's tool calls, with CI exit codes.
+- [traceroot](https://github.com/traceroot-ai/traceroot) 🆓💰 - Open-source observability platform for AI agents that runs LLM-judge detectors on sampled production traces and offline evals with code or LLM scorers.
+- [Evalkeeper](https://github.com/seanhudson/evalkeeper) 🆓 - TypeScript eval harness that compares models on a person-confirmed answer key by accuracy, must-pass misses, speed and cost, with a weekly drift check.
 
 ## Test Analytics and Triage
 
@@ -270,6 +282,9 @@ Tools to test LLM applications themselves (security, robustness, hallucination).
 - [InferDoctor](https://github.com/anguoyang/inferdoctor) 🆓 - Evidence-driven diagnosis and CI regression gating for LLM applications (RAG, agents, inference): identifies the first broken layer from collected evidence, with PASS / BLOCKED / INCONCLUSIVE gate verdicts.
 - [TestMu AI Agent Testing](https://www.testmuai.com/agent-testing/) 💰 - Testing platform for chat, voice, phone, video, and image AI agents that uses simulated users, hallucination checks, and quality scoring.
 - [agentest](https://github.com/srpadmanabhuni/agentest) 🆓 - Offline, deterministic tests of recorded OpenTelemetry GenAI agent traces, A2A AgentCards and MCP tool lists, with no LLM judge required.
+- [SurfaceLoom](https://github.com/LeonEvo1103/surfaceloom) 🆓 - Experimental framework for testing tool-using AI agents in real browser runs: a denied tool must execute zero times and an approved one exactly once, verified by independent side-effect probes.
+- [AgentLeak](https://github.com/yagobski/agentleak) 🆓 - Checks agent tool calls, memory and outputs for leaked personal data or secrets and can fail CI on a leak.
+- [Bot Lookout](https://botlookout.com/) 💰 - External QA for customer support AI agents that asks the live chat customer questions and checks each reply against the company's own help pages, with a free first check.
 
 ## Browser Automation for AI Agents
 
@@ -296,6 +311,7 @@ Essential reading on AI in software testing.
 - [20 Open-Source Projects Redefining AI + Playwright Testing](https://bug0.com/blog/20-underdog-open-source-projects-pushing-limits-ai-playwright) - Roundup of emerging AI Playwright projects.
 - [Best 12 Generative AI Testing Tools 2026](https://hashnode.com/blog/best-generative-ai-testing-tools-2026) - Ranked review of top GenAI testing platforms.
 - [Give your AI eyes: Introducing Chrome DevTools MCP](https://addyosmani.com/blog/devtools-mcp/) - Deep dive on Chrome DevTools MCP by Addy Osmani.
+- [LLM Testing: How to Test LLM Apps](https://aitestingguide.com/how-to-test-llm-applications/) - Compares DeepEval, Ragas, Promptfoo, Langfuse, Phoenix and LangSmith, with pytest code for unit and end-to-end checks.
 
 ## Courses and Tutorials
 
@@ -332,6 +348,7 @@ Learning resources for AI-powered testing.
 - [awesome-ai-pentest](https://github.com/insidetrust/awesome-ai-pentest) - AI-assisted penetration testing.
 - [awesome-llm-security](https://github.com/corca-ai/awesome-llm-security) - LLM security tools and resources.
 - [awesome-mutation-testing](https://github.com/theofidry/awesome-mutation-testing) - Mutation testing resources.
+- [awesome-ios-device-automation](https://github.com/viktor-svirsky/awesome-ios-device-automation#ai-agents-and-mcp-servers) - MCP servers and agents that drive physical iPhones and iPads, such as Appium MCP running tests on a real iPhone.
 
 ## Contributing
 
