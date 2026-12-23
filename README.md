@@ -280,6 +280,7 @@ Tools to test LLM applications themselves (security, robustness, hallucination).
 - [agentest](https://github.com/srpadmanabhuni/agentest) 🆓 - Offline, deterministic tests of recorded OpenTelemetry GenAI agent traces, A2A AgentCards and MCP tool lists, with no LLM judge required.
 - [SurfaceLoom](https://github.com/LeonEvo1103/surfaceloom) 🆓 - Experimental framework for testing tool-using AI agents in real browser runs: a denied tool must execute zero times and an approved one exactly once, verified by independent side-effect probes.
 - [AgentLeak](https://github.com/yagobski/agentleak) 🆓 - Checks agent tool calls, memory and outputs for leaked personal data or secrets and can fail CI on a leak.
+- [Bot Lookout](https://botlookout.com/) 💰 - External QA for customer support AI agents that asks the live chat customer questions and checks each reply against the company's own help pages, with a free first check.
 
 ## Browser Automation for AI Agents
 
