@@ -311,6 +311,7 @@ Essential reading on AI in software testing.
 - [Best 12 Generative AI Testing Tools 2026](https://hashnode.com/blog/best-generative-ai-testing-tools-2026) - Ranked review of top GenAI testing platforms.
 - [Give your AI eyes: Introducing Chrome DevTools MCP](https://addyosmani.com/blog/devtools-mcp/) - Deep dive on Chrome DevTools MCP by Addy Osmani.
 - [LLM Testing: How to Test LLM Apps](https://aitestingguide.com/how-to-test-llm-applications/) - Compares DeepEval, Ragas, Promptfoo, Langfuse, Phoenix and LangSmith, with pytest code for unit and end-to-end checks.
+- [Agentic Mobile Testing: How to Test Mobile Apps with AI Agents and MCP](https://test-squad.net/blog/agentic-mobile-testing) - Five checklists for letting AI agents test mobile apps through MCP, with code examples and runs of mobile-mcp, appium-mcp, Maestro MCP and Mobilewright.
 
 ## Courses and Tutorials
 
