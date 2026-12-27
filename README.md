@@ -244,6 +244,7 @@ AI-enhanced performance, load, and chaos testing.
 - [WebPageTest](https://www.webpagetest.org/) 🆓💰 - Performance testing with AI-suggested optimizations.
 - [LoadView](https://www.loadview-testing.com/) 💰 - Cloud-based load testing with AI-powered insights.
 - [Akamas](https://akamas.io/) 💰 - AI-driven performance optimization and tuning.
+- [k6 Load Test Prompt](https://github.com/SnehalP75/k6-load-test-prompt) 🆓 - Prompt that turns an AI assistant (Claude Code, Cursor, Copilot, ChatGPT) into a k6 helper that writes, runs and explains a load test suite for your web app or API, with safety guards and CI/CD templates.
 
 ## AI for Accessibility Testing
 
