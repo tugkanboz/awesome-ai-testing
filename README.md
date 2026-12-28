@@ -284,7 +284,7 @@ Tools to test LLM applications themselves (security, robustness, hallucination).
 - [SurfaceLoom](https://github.com/LeonEvo1103/surfaceloom) 🆓 - Experimental framework for testing tool-using AI agents in real browser runs: a denied tool must execute zero times and an approved one exactly once, verified by independent side-effect probes.
 - [AgentLeak](https://github.com/yagobski/agentleak) 🆓 - Checks agent tool calls, memory and outputs for leaked personal data or secrets and can fail CI on a leak.
 - [Bot Lookout](https://botlookout.com/) 💰 - External QA for customer support AI agents that asks the live chat customer questions and checks each reply against the company's own help pages, with a free first check.
-- [testbud](https://github.com/zernie/testbud) 🆓 - Tests for a Claude Code setup: runs a real model many times to measure how often a skill fires or a CLAUDE.md rule is followed, and tests hooks in a sandbox without a model.
+- [testbud](https://github.com/zernie/testbud) 🆓 - Like ESLint and Jest for a Claude Code setup: grades hooks, skills, subagents and CLAUDE.md with a fix for each problem, and tests that they work without a model. Its evals run a real model many times, with and without a skill or rule, to measure if the skill fires, if the rule is followed and what it costs.
 
 ## Browser Automation for AI Agents
 
