@@ -52,6 +52,7 @@ Tools that generate test cases from code, requirements, or user behavior using A
 - [Cursor](https://cursor.com/) 💰 - AI-first code editor with strong test generation capabilities for major frameworks.
 - [Claude Code](https://claude.com/product/claude-code) 💰 - Anthropic's terminal-based agentic coding assistant, useful for test suite generation and refactoring.
 - [Apex verify](https://github.com/apex-engine-dev/apex-verify) 🆓 - Generates tests from the task description without seeing the patch, keeps only tests that fail on the old code, and reports whether an AI agent's change is ready, not ready or unknown, with evidence.
+- [test-design-techniques](https://github.com/qaqcqe/test-design-techniques) 🆓 - Agent skills for Claude Code, Codex and Cursor that design test cases with boundary value analysis, decision tables and state transition, run a missing-case checklist and report a coverage count.
 
 ## MCP-Based Testing
 
