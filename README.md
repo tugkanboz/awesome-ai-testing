@@ -188,6 +188,7 @@ Use LLMs to evaluate test outputs, assertions, and quality.
 - [judgeproof](https://github.com/woqsi/judgeproof) 🆓 - CLI that checks LLM judges against human labels and verifies they received the agent's tool calls, with CI exit codes.
 - [traceroot](https://github.com/traceroot-ai/traceroot) 🆓💰 - Open-source observability platform for AI agents that runs LLM-judge detectors on sampled production traces and offline evals with code or LLM scorers.
 - [Evalkeeper](https://github.com/seanhudson/evalkeeper) 🆓 - TypeScript eval harness that compares models on a person-confirmed answer key by accuracy, must-pass misses, speed and cost, with a weekly drift check.
+- [AION forecast audit](https://github.com/ztxtech/aion) 🆓 - Freezes eligible forecast origins, compares paired MAE on shared cases only, and reports coverage and results by horizon so a wider history window cannot win by dropping hard cases.
 
 ## Test Analytics and Triage
 
