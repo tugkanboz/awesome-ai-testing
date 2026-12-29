@@ -118,6 +118,7 @@ End-to-end testing platforms with AI at the core.
 - [TestSprite](https://www.testsprite.com/) 🆓💰 - AI testing agent that runs end-to-end and API tests against your live app in the cloud and reports failures back to coding agents through its open-source CLI.
 - [Dr. Canary](https://www.drcanary.com/capabilities/ai-qa-testing/) 💰 - QA agent that uses your live product in a browser as someone new, with no script, and reports each finding with a screenshot of what it saw.
 - [defectly.ai](https://defectly.ai) 🆓💰 - AI testing service for staging and pull request preview deployments: commit checks and reproducible bug reports (steps, screenshot) filed as GitHub issues.
+- [WrightTest](https://wrighttest.com/) 🆓 - Self-hosted workspace with an AI Workspace that turns natural-language requirements into reviewable Playwright, HTTP/API and SQL checks, verifies discovered locators against the live page, and suggests locator-only repairs for human approval.
 
 ## Mobile AI Testing
 
