@@ -55,6 +55,8 @@ Tools that generate test cases from code, requirements, or user behavior using A
 
 ## MCP-Based Testing
 
+- [Audital](https://audital.ai/docs?src=gh_tugkanboz_awesome_ai_testing#agents) 💰 - Deterministic pre-action gating, post-action HTTPS readback, and Ed25519 receipts for AI agent tool calls (free Observe tier available).
+
 Tools and servers that use the Model Context Protocol to give AI agents browser control and testing capabilities.
 
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) 🆓 - Official Playwright MCP server giving AI agents full browser control through structured accessibility snapshots.
