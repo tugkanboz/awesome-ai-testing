@@ -284,6 +284,7 @@ Tools to test LLM applications themselves (security, robustness, hallucination).
 - [SurfaceLoom](https://github.com/LeonEvo1103/surfaceloom) 🆓 - Experimental framework for testing tool-using AI agents in real browser runs: a denied tool must execute zero times and an approved one exactly once, verified by independent side-effect probes.
 - [AgentLeak](https://github.com/yagobski/agentleak) 🆓 - Checks agent tool calls, memory and outputs for leaked personal data or secrets and can fail CI on a leak.
 - [Bot Lookout](https://botlookout.com/) 💰 - External QA for customer support AI agents that asks the live chat customer questions and checks each reply against the company's own help pages, with a free first check.
+- [highbar](https://github.com/vinimlo/highbar) 🆓 - Sends messages to a running AI agent and checks its tool calls, their arguments and order, and its reply against a YAML spec, with no LLM judge.
 
 ## Browser Automation for AI Agents
 
