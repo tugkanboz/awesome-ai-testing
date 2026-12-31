@@ -120,7 +120,6 @@ End-to-end testing platforms with AI at the core.
 - [defectly.ai](https://defectly.ai) 🆓💰 - AI testing service for staging and pull request preview deployments: commit checks and reproducible bug reports (steps, screenshot) filed as GitHub issues.
 - [Cotton](https://www.heycotton.app/testing) 🆓💰 - Chrome extension that tests your website like a real visitor, writes the checks for you, and retries each bug until it knows exactly what sets it off, then shares one link with steps, screenshots and a video. Free to start.
 
-
 ## Mobile AI Testing
 
 AI-powered tools specifically for mobile app testing.
