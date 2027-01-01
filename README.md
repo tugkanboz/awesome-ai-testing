@@ -72,6 +72,7 @@ Tools and servers that use the Model Context Protocol to give AI agents browser 
 - [DVERA](https://github.com/SuresoftTechnologies/dvera-plugin) 🆓💰 - MIT-licensed MCP server for generating and running C/C++ unit and integration tests with a licensed Suresoft CT installation.
 - [Mobilebox](https://github.com/mobilebox-dev/mobilebox) 🆓💰 - Coding agents connect to a hosted MCP server to start a cloud Android phone or an iPhone or iPad simulator and install the app under test.
 - [TestMu Embody](https://www.testmuai.com/embody/) 🆓💰 - Hosted MCP server that leases real iPhones, real Android phones, Android emulators, iOS simulators, Macs and Linux desktops to AI agents by the minute, so an agent can install a build, drive the app from screenshots and the UI tree, and read device logs.
+- [ChronoVM MCP](https://chronovm.com/docs/mcp) 🆓💰 - Hosted Streamable HTTP MCP server (`https://chronovm.com/mcp`) giving AI coding and QA agents hardware-isolated bare-metal Linux 6.12 KVM microVM sandboxes (~12.5 ms TTI, live CoW forks, 3-way Merkle merges, elastic 1–32 vCPU scaling) to run parallel test suites, Playwright browser checks, and integration verifications safely.
 
 ## Self-Healing Test Frameworks
 
