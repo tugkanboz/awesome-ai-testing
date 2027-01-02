@@ -285,6 +285,8 @@ Tools to test LLM applications themselves (security, robustness, hallucination).
 - [AgentLeak](https://github.com/yagobski/agentleak) 🆓 - Checks agent tool calls, memory and outputs for leaked personal data or secrets and can fail CI on a leak.
 - [Bot Lookout](https://botlookout.com/) 💰 - External QA for customer support AI agents that asks the live chat customer questions and checks each reply against the company's own help pages, with a free first check.
 
+- [free-ai-tools-collection](https://github.com/lih496242/free-ai-tools-collection) 🆓 - Open-source guardrail tools for LLM and API failures that do not throw errors, fault-injection tested with 632 tests and runnable browser demos.
+
 ## Browser Automation for AI Agents
 
 Browser automation libraries designed for or commonly used by AI agents.
